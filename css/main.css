@@ -1,0 +1,106 @@
+.hub {
+  position: relative;
+  z-index: 2;
+  width: min(560px, 100%);
+  text-align: center;
+  padding: 20px;
+  animation: hubIn 0.65s cubic-bezier(0.2, 0.9, 0.2, 1.05) forwards;
+}
+
+.hub-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--pink-soft);
+  margin-bottom: 14px;
+  opacity: 0.9;
+}
+
+.hub-subtitle {
+  margin-top: 14px;
+  font-family: var(--font-mono);
+  font-size: clamp(12px, 2vw, 14px);
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.hub-actions {
+  margin-top: 34px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.hub-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 26px 20px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  backdrop-filter: blur(8px);
+  text-decoration: none;
+  color: var(--white);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+  transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
+}
+
+.hub-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  background: var(--surface-hover);
+  box-shadow: 0 18px 46px rgba(255, 45, 117, 0.26);
+}
+
+.hub-card-primary {
+  background: linear-gradient(155deg, rgba(255, 45, 117, 0.28), rgba(184, 0, 61, 0.22));
+  border-color: rgba(255, 45, 117, 0.45);
+}
+
+.hub-card-primary:hover {
+  background: linear-gradient(155deg, rgba(255, 45, 117, 0.38), rgba(184, 0, 61, 0.3));
+  box-shadow: 0 18px 48px rgba(255, 45, 117, 0.38);
+}
+
+.hub-icon {
+  font-size: 28px;
+  line-height: 1;
+  filter: drop-shadow(0 0 12px rgba(255, 45, 117, 0.65));
+}
+
+.hub-card-title {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.hub-card-desc {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@keyframes hubIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 520px) {
+  .hub-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .hub-card {
+    padding: 22px 18px;
+  }
+}
