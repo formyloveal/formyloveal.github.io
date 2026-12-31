@@ -9,9 +9,41 @@
   <link rel="stylesheet" href="css/main.css" />
 </head>
 <body>
+  <div class="hub-ambient" aria-hidden="true">
+    <!-- Heart spoiler (left): pulsing heart aura + floating pink hearts + tiny word echo -->
+    <span class="ambient-glow-heart"></span>
+    <span class="ambient-item amb-heart amb-h1">♥</span>
+    <span class="ambient-item amb-heart amb-h2">♥</span>
+    <span class="ambient-item amb-heart amb-h3">♥</span>
+    <span class="ambient-item amb-heart amb-h4">♥</span>
+    <span class="ambient-item amb-word amb-w1">I love you</span>
+    <span class="ambient-item amb-word amb-w2">forever</span>
+
+    <!-- List / fireworks spoiler (center/top): mini looping purple & green bursts + stars -->
+    <span class="ambient-fw ambient-fw-1"></span>
+    <span class="ambient-fw ambient-fw-2"></span>
+    <span class="ambient-item amb-fw-purple amb-f1">✦</span>
+    <span class="ambient-item amb-fw-green amb-f2">✦</span>
+    <span class="ambient-item amb-fw-purple amb-f3">✦</span>
+    <span class="ambient-item amb-dot amb-d1"></span>
+    <span class="ambient-item amb-dot amb-d2"></span>
+    <span class="ambient-item amb-dot amb-d3"></span>
+
+    <!-- Rose spoiler (right): crimson aura + floating rose petals + lime meadow hint -->
+    <span class="ambient-glow-rose"></span>
+    <span class="ambient-meadow"></span>
+    <span class="ambient-item amb-rose amb-r1">✿</span>
+    <span class="ambient-item amb-rose amb-r2">✿</span>
+    <span class="ambient-item amb-word amb-w3">Te amo, Al</span>
+    <span class="ambient-item amb-petal amb-p1"></span>
+    <span class="ambient-item amb-petal amb-p2"></span>
+    <span class="ambient-item amb-petal amb-p3"></span>
+    <span class="ambient-item amb-dot amb-d4"></span>
+    <span class="ambient-item amb-dot amb-d5"></span>
+  </div>
+
   <main class="stage">
     <section class="hub" aria-label="Main menu">
-      <p class="hub-eyebrow">[main] welcome</p>
       <h1 class="main-title">For Al.</h1>
       <p class="hub-subtitle">Choose where you want to go.</p>
 
@@ -19,13 +51,19 @@
         <a class="hub-card hub-card-primary" href="heart.html">
           <span class="hub-icon" aria-hidden="true">♥</span>
           <span class="hub-card-title">Heart</span>
-          <span class="hub-card-desc">Open the heart message</span>
+          <span class="hub-card-desc">So you can feel my heartbeat</span>
         </a>
 
-        <a class="hub-card" href="list.html">
-          <span class="hub-icon" aria-hidden="true">✦</span>
+        <a class="hub-card hub-card-list" href="list.html">
+          <span class="hub-icon hub-icon-list" aria-hidden="true">✦</span>
           <span class="hub-card-title">List</span>
-          <span class="hub-card-desc">Explore our list</span>
+          <span class="hub-card-desc">For when you have doubts</span>
+        </a>
+
+        <a class="hub-card hub-card-rose" href="rose.html">
+          <span class="hub-icon hub-icon-rose" aria-hidden="true">✿</span>
+          <span class="hub-card-title">Rose</span>
+          <span class="hub-card-desc">My first rose for you</span>
         </a>
       </nav>
     </section>

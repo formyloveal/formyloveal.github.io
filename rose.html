@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Te amo, Al — Rosa 3D</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='35%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%23ff9abb'/%3E%3Cstop offset='45%25' stop-color='%23ff2d75'/%3E%3Cstop offset='100%25' stop-color='%23b8003d'/%3E%3C/radialGradient%3E%3Cfilter id='s' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeDropShadow dx='0' dy='4' stdDeviation='4' flood-color='%23ff2d75' flood-opacity='.55'/%3E%3C/filter%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050508'/%3E%3Cpath filter='url(%23s)' fill='url(%23g)' d='M32 54S9 40.5 9 23.8C9 15.6 15.1 10 22.2 10c4.4 0 7.8 2 9.8 5.1C34 12 37.4 10 41.8 10 48.9 10 55 15.6 55 23.8 55 40.5 32 54 32 54Z'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/rose.css" />
+</head>
+<body>
+  <a class="back-link" href="index.html">← back</a>
+  <button class="replay-pill" id="replayBtn" type="button" aria-label="Replay rose animation">↻ replay</button>
+
+  <main class="stage rose-stage" id="stage">
+    <div class="rose-camera">
+      <div class="rose-tilt" id="roseTilt">
+        <div class="rose-scene">
+          <section class="rose-3d" id="rose" aria-label="Rosa roja en 3D formada con la frase Te amo, Al"></section>
+        </div>
+      </div>
+    </div>
+
+    <section class="letter-overlay" id="letterOverlay" aria-label="Carta para Al" aria-hidden="true">
+      <article class="letter-card">
+        <p class="letter-text" id="letterText"></p>
+        <div class="letter-divider" aria-hidden="true">
+          <span class="letter-line"></span>
+          <span class="letter-heart">♥</span>
+          <span class="letter-line"></span>
+        </div>
+      </article>
+    </section>
+
+    <div class="letter-cta-wrap">
+      <button class="open-letter-btn" id="letterBtn" type="button" aria-expanded="false">
+        <span class="open-letter-icon" aria-hidden="true">✉</span>
+        <span class="open-letter-label" id="letterBtnLabel">Open Letter</span>
+      </button>
+    </div>
+
+    <div class="glow rose-glow" aria-hidden="true"></div>
+  </main>
+
+  <script src="js/rose.js"></script>
+</body>
+</html>
